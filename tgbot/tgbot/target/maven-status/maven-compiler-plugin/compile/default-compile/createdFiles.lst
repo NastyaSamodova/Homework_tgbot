@@ -1,0 +1,9 @@
+ru\samanas\university\tgbot\tgbot\controller\CurrencyController.class
+ru\samanas\university\tgbot\tgbot\dto\GetCursOnDateXmlResult.class
+ru\samanas\university\tgbot\tgbot\dto\GetCursOnDateXml.class
+ru\samanas\university\tgbot\tgbot\dto\GetCursOnDateXmlResponse.class
+ru\samanas\university\tgbot\tgbot\config\AppConfig.class
+ru\samanas\university\tgbot\tgbot\dto\ValuteCursOnDate.class
+ru\samanas\university\tgbot\tgbot\service\CentralRussianBankService.class
+ru\samanas\university\tgbot\tgbot\service\BotService.class
+ru\samanas\university\tgbot\tgbot\TgbotApplication.class
